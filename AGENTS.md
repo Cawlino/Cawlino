@@ -1,5 +1,7 @@
 # Protocolo Universal de Agentes de IA
 
+- **Navegação Obsidian:** [[.context/STATUS|STATUS]] · [[.context/MEMORY|MEMORY]] · [[.context/DECISIONS|DECISIONS]] · [[README]]
+
 Este repositório adota o padrão **Universal Project Memory (UPM)** para sincronização contínua de contexto.
 
 Qualquer agente operando neste projeto deve:

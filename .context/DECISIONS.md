@@ -1,4 +1,16 @@
+---
+project: "Cawlino"
+type: decisions
+status: active
+updated: "2026-12-21"
+tags:
+  - upm
+  - decisions
+---
+
 # Architectural Decision Records (ADRs) - Cawlino
+
+- **Navegação:** [[STATUS]] · [[MEMORY]] · [[AGENTS]]
 
 ## ADR-001: Padrão Resumido de 4 Tópicos para Projetos em Destaque
 - **Status:** Aceito
